@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC-TAC-TOE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>TIC-TAC-TOE</h1>
+        <div id="game" class="mode-buttons">
+            <button onclick="startGame('player')">Player vs Player</button>
+            <button onclick="startGame('computer')">Player vs Computer</button>
+        </div>
+        <div id="board" class="board"></div>
+        <p id="status"></p>
+        <button onclick="resetGame()" class="restart-btn">Restart Game</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
